@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Year 7 East - Gigantes Vivos | MakeCode Year 7</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Sixtyfour+Convergence&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ====== ENCABEZADO Y MENÚ ====== -->
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <img src="img/Captura.JPG" alt="St. Patrick's College">
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">☰ Menú</button>
+
+      <nav class="nav" id="nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="year7-north.html">Year 7 North - SampaLand</a></li>
+          <li><a href="year7-west.html">Year 7 West - PixelTerritory</a></li>
+          <li><a href="year7-east.html" aria-current="page">Year 7 East - Gigantes Vivos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====== SECCIÓN 1: título y carrusel ======
+         Fondo: clase "fondo-oscuro" en css/styles.css -->
+    <section class="seccion fondo-oscuro">
+      <div class="seccion-inner">
+        <div class="panel">
+          <h1>Year 7 East - Gigantes Vivos</h1>
+        </div>
+
+        <!-- ====== CARRUSEL DE GIF ======
+             Agrega o quita <li> según tus GIF. data-duracion (segundos) es opcional
+             en cada <img>; el del <section> es la duración por defecto. -->
+        <section class="banner" aria-label="Juegos de Year 7 East" data-duracion="5">
+          <ul class="banner-pista">
+            <li class="banner-slide"><video src="img/carrusel/east/2026-10-14 23-16-57.mkv" alt="Juego Cabo Polonio"></li>
+            <li class="banner-slide"><video src="img/carrusel/east/2026-10-14 23-17-28.mkv" alt="Juego Parque Rivera"></li>
+            <li class="banner-slide"><video src="img/carrusel/east/2026-10-14 23-18-03.mkv" alt="Juego Isla de Lobos"></li>
+            <li class="banner-slide"><video src="img/carrusel/east/2026-10-14 23-18-37.mkv" alt="Juego Playa Carrasco"></li>
+            <li class="banner-slide"><video src="img/carrusel/east/2026-10-14 23-19-01.mkv" alt="Juego Playa de Pocitos"></li>
+          </ul>
+
+          <button class="banner-btn anterior" aria-label="GIF anterior">◀</button>
+          <button class="banner-btn siguiente" aria-label="GIF siguiente">▶</button>
+          <div class="banner-puntos"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ====== SECCIÓN 2: proyectos ======
+         Fondo: clase "fondo-east" en css/styles.css -->
+    <section class="seccion fondo-east" aria-label="Proyectos">
+      <div class="seccion-inner">
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/east/Cabo Polonio.JPG" alt="Captura del juego Cabo Polonio">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Martinez</li>
+              <li>Folle</li>
+              <li>Prattes</li>
+              <li>Ciliberti</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S02307-40261-89523-11504" target="_blank" rel="noopener">Cabo Polonio <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/east/Parque Rivera.JPG" alt="Captura del juego Parque Rivera">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Chiarino</li>
+              <li>Zerbino</li>
+              <li>Nicola</li>
+              <li>Sartori</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://makecode.com/_cqpTFg9Ko3Hu" target="_blank" rel="noopener">Parque Rivera <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/east/Isla de lobos.JPG" alt="Captura del juego Isla de Lobos">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Egozcue</li>
+              <li>Genitle</li>
+              <li>Arocena</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S93078-99413-67986-42089" target="_blank" rel="noopener">Isla de Lobos <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/east/Playa Carrasco.JPG" alt="Captura del juego Playa Carrasco">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Bernheim</li>
+              <li>Pol</li>
+              <li>Coitiño</li>
+              <li>Condorelli</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S41423-83370-64819-82154" target="_blank" rel="noopener">Playa Carrasco <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/east/Playa Pocitos.JPG" alt="Captura del juego Playa de Pocitos">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Aishemberg</li>
+              <li>Barros</li>
+              <li>Gorriaran</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S57930-45515-11442-76986" target="_blank" rel="noopener">Playa de Pocitos <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <nav class="cards" aria-label="Otros grupos">
+          <a class="card" href="year7-north.html">Year 7 North</a>
+          <a class="card" href="year7-west.html">Year 7 West</a>
+        </nav>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

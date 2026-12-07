@@ -1,0 +1,36 @@
+IMÁGENES QUE USA EL SITIO
+Pon cada archivo con este nombre en su carpeta, o cambia la ruta en el HTML.
+
+img/logo-spc.jpg                 Logo del colegio (todas las páginas)
+
+img/fondos/  (se cambian en css/styles.css, sección «Fondos de cada sección»)
+  inicio.gif                     Fondo de ladrillos de la página de inicio
+  oscuro.jpg                     Fondo oscuro de la parte de arriba de North, West y East
+  north.gif                      Fondo de los proyectos de North
+  west.gif                       Fondo de los proyectos de West
+  east.gif                       Fondo de los proyectos de East
+
+img/carrusel/  (GIF de cada carrusel, se cambian en el HTML de cada página)
+  inicio/1.gif, 2.gif, 3.gif
+  north/1.gif, 2.gif, 3.gif, 4.gif
+  west/1.gif, 2.gif, 3.gif, 4.gif, 5.gif
+  east/1.gif, 2.gif, 3.gif, 4.gif, 5.gif
+
+img/proyectos/  (fotos de cada proyecto, se cambian en el HTML de cada página)
+  north/
+    plaza-independencia.jpg      Plaza Independencia
+    cerro-pan-de-azucar.jpg      Cerro Pan de Azúcar
+    arroyo-carrasco.jpg          Arroyo Carrasco
+    playa-ramirez.jpg            Playa Ramirez
+  west/
+    picudo.jpg                   Colonia, picudo rojo
+    playa-carrasco.jpg           Playa de Carrasco
+    arroyo-carrasco.jpg          Arroyo Carrasco
+    rio-santa-lucia.jpg          Río Santa Lucía
+    parque-roosvelt.jpg          Parque Roosvelt
+  east/
+    cabo-polonio.jpg             Cabo Polonio
+    parque-rivera.jpg            Parque Rivera
+    isla-de-lobos.jpg            Isla de Lobos
+    playa-carrasco.jpg           Playa Carrasco
+    playa-pocitos.jpg            Playa de Pocitos

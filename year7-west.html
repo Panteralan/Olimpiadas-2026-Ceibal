@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Year 7 West - PixelTerritory | MakeCode Year 7</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Sixtyfour+Convergence&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ====== ENCABEZADO Y MENÚ ====== -->
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <img src="img/Captura.JPG" alt="St. Patrick's College">
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">☰ Menú</button>
+
+      <nav class="nav" id="nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="year7-north.html">Year 7 North - SampaLand</a></li>
+          <li><a href="year7-west.html" aria-current="page">Year 7 West - PixelTerritory</a></li>
+          <li><a href="year7-east.html">Year 7 East - Gigantes Vivos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====== SECCIÓN 1: título y carrusel ======
+         Fondo: clase "fondo-oscuro" en css/styles.css -->
+    <section class="seccion fondo-oscuro">
+      <div class="seccion-inner">
+        <div class="panel">
+          <h1>Year 7 West - PixelTerritory</h1>
+        </div>
+
+        <!-- ====== CARRUSEL DE GIF ======
+             Agrega o quita <li> según tus GIF. data-duracion (segundos) es opcional
+             en cada <img>; el del <section> es la duración por defecto. -->
+        <section class="banner" aria-label="Juegos de Year 7 West" data-duracion="5">
+          <ul class="banner-pista">
+            <li class="banner-slide"><video src="img/carrusel/west/2026-10-14 21-20-25.mkv" alt="Juego Colonia, picudo rojo"></li>
+            <li class="banner-slide"><video src="img/carrusel/west/2026-10-14 21-23-12.mkv" alt="Juego Playa de Carrasco"></li>
+            <li class="banner-slide"><video src="img/carrusel/west/2026-10-14 21-24-12.mkv" alt="Juego Arroyo Carrasco"></li>
+            <li class="banner-slide"><video src="img/carrusel/west/2026-10-14 21-24-45.mkv" alt="Juego Río Santa Lucía"></li>
+            <li class="banner-slide"><video src="img/carrusel/west/2026-10-14 21-25-41.mkv" alt="Juego Parque Roosvelt"></li>
+          </ul>
+
+          <button class="banner-btn anterior" aria-label="GIF anterior">◀</button>
+          <button class="banner-btn siguiente" aria-label="GIF siguiente">▶</button>
+          <div class="banner-puntos"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ====== SECCIÓN 2: proyectos ======
+         Fondo: clase "fondo-west" en css/styles.css -->
+    <section class="seccion fondo-west" aria-label="Proyectos">
+      <div class="seccion-inner">
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/west/picudo.jpg" alt="Captura del juego Colonia, picudo rojo">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Orge</li>
+              <li>Parolin</li>
+              <li>Vergara</li>
+              <li>Ghirardi</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S82560-33128-93070-71715" target="_blank" rel="noopener">Colonia, picudo rojo <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/west/Playa Carrasco.JPG" alt="Captura del juego Playa de Carrasco">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Cassoni</li>
+              <li>Caputto</li>
+              <li>Pereira</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S45748-04164-50055-97823" target="_blank" rel="noopener">Playa de Carrasco <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/west/Arroyo Carrasco.JPG" alt="Captura del juego Arroyo Carrasco">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Casal</li>
+              <li>Jung</li>
+              <li>Alonso</li>
+              <li>Verderosa</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S32812-12928-46807-57473" target="_blank" rel="noopener">Arroyo Carrasco <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/west/Rio Santa Lucia.JPG" alt="Captura del juego Río Santa Lucía">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Pintos</li>
+              <li>Oribe</li>
+              <li>Brandon</li>
+              <li>Calabia</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S63397-26315-65603-45846" target="_blank" rel="noopener">Río Santa Lucía <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/west/Parque Roosvelt.JPG" alt="Captura del juego Parque Roosvelt">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Yoffe</li>
+              <li>Gamella</li>
+              <li>De Biase</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S41873-73832-82437-78919" target="_blank" rel="noopener">Parque Roosvelt <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <nav class="cards" aria-label="Otros grupos">
+          <a class="card" href="year7-north.html">Year 7 North</a>
+          <a class="card" href="year7-east.html">Year 7 East</a>
+        </nav>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

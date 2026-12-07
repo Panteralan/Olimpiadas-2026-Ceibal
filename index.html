@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | MakeCode Year 7</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Sixtyfour+Convergence&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ====== ENCABEZADO Y MENÚ ====== -->
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <img src="img/Captura.JPG" alt="St. Patrick's College">
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">☰ Menú</button>
+
+      <nav class="nav" id="nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="year7-north.html">Year 7 North - SampaLand</a></li>
+          <li><a href="year7-west.html">Year 7 West - PixelTerritory</a></li>
+          <li><a href="year7-east.html">Year 7 East - Gigantes Vivos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Fondo: clase "fondo-inicio" en css/styles.css -->
+    <section class="seccion fondo-inicio">
+      <div class="seccion-inner">
+
+        <!-- ====== TÍTULO ====== -->
+        <div class="panel">
+          <h1>Territorios vivos programados en MakeCode.</h1>
+        </div>
+
+        <!-- ====== CARRUSEL DE GIF ======
+             Agrega o quita <li> según tus GIF. data-duracion (segundos) es opcional
+             en cada <img>; el del <section> es la duración por defecto. -->
+
+        <!-- ====== TARJETAS ====== -->
+        <nav class="cards" aria-label="Grupos">
+          <a class="card" href="year7-north.html">Year 7 North</a>
+          <a class="card" href="year7-west.html">Year 7 West</a>
+          <a class="card" href="year7-east.html">Year 7 East</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

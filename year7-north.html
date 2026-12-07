@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Year 7 North - SampaLand | MakeCode Year 7</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Sixtyfour+Convergence&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ====== ENCABEZADO Y MENÚ ====== -->
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <img src="img/Captura.JPG" alt="St. Patrick's College">
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">☰ Menú</button>
+
+      <nav class="nav" id="nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="year7-north.html" aria-current="page">Year 7 North - SampaLand</a></li>
+          <li><a href="year7-west.html">Year 7 West - PixelTerritory</a></li>
+          <li><a href="year7-east.html">Year 7 East - Gigantes Vivos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====== SECCIÓN 1: título y carrusel ======
+         Fondo: clase "fondo-oscuro" en css/styles.css -->
+    <section class="seccion fondo-oscuro">
+      <div class="seccion-inner">
+        <div class="panel">
+          <h1>Year 7 North - SampaLand</h1>
+        </div>
+
+        <!-- ====== CARRUSEL DE GIF ======
+             Agrega o quita <li> según tus GIF. data-duracion (segundos) es opcional
+             en cada <img>; el del <section> es la duración por defecto. -->
+        <section class="banner" aria-label="Juegos de Year 7 North" data-duracion="5">
+          <ul class="banner-pista">
+            <li class="banner-slide"><video src="img/carrusel/north/2026-10-14 20-34-29.mp4" alt="Juego Plaza Independencia"></li>
+            <li class="banner-slide"><video src="img/carrusel/north/2026-10-14 19-57-52.mkv" alt="Juego Cerro Pan de Azúcar"></li>
+            <li class="banner-slide"><video src="img/carrusel/north/2026-10-14 20-30-14.mkv" alt="Juego Arroyo Carrasco"></li>
+            <li class="banner-slide"><video src="img/carrusel/north/2026-10-14 20-32-21.mkv" alt="Juego Playa Ramirez"></li>
+          </ul>
+
+          <button class="banner-btn anterior" aria-label="GIF anterior">◀</button>
+          <button class="banner-btn siguiente" aria-label="GIF siguiente">▶</button>
+          <div class="banner-puntos"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ====== SECCIÓN 2: proyectos ======
+         Fondo: clase "fondo-north" en css/styles.css -->
+    <section class="seccion fondo-north" aria-label="Proyectos">
+      <div class="seccion-inner">
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/north/Plaza.JPG" alt="Captura del juego Plaza Independencia">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Méndez</li>
+              <li>Sciarra</li>
+              <li>Suárez</li>
+              <li>Verderosa</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S76608-78738-43650-41129" target="_blank" rel="noopener">Plaza Independencia <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/north/Cerro.JPG" alt="Captura del juego Cerro Pan de Azúcar">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Secco</li>
+              <li>Luque</li>
+              <li>Rodriguez</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S67856-85135-74581-40330" target="_blank" rel="noopener">Cerro Pan de Azúcar <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/north/Arroyo Carrasco.JPG" alt="Captura del juego Arroyo Carrasco">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Candia</li>
+              <li>Infantozzi</li>
+              <li>Herrera</li>
+              <li>Lagos</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S83289-84214-15056-13892" target="_blank" rel="noopener">Arroyo Carrasco <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <article class="proyecto">
+          <div class="proyecto-panel">
+            <img class="proyecto-img" src="img/proyectos/north/Playa Ramirez.JPG" alt="Captura del juego Playa Ramirez">
+            <ul class="proyecto-equipo" aria-label="Integrantes">
+              <li>Nieves</li>
+              <li>Papasan</li>
+              <li>Castro</li>
+              <li>Della Torre</li>
+            </ul>
+          </div>
+          <h2 class="proyecto-titulo">
+            <a href="https://arcade.makecode.com/S56500-45036-55262-32092" target="_blank" rel="noopener">Playa Ramirez <span aria-hidden="true">▶</span></a>
+          </h2>
+        </article>
+
+        <nav class="cards" aria-label="Otros grupos">
+          <a class="card" href="year7-west.html">Year 7 West</a>
+          <a class="card" href="year7-east.html">Year 7 East</a>
+        </nav>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

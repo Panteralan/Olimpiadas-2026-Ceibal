@@ -1,0 +1,410 @@
+/* =========================================
+   MakeCode Year 7 — estilos
+   ========================================= */
+
+/* ====== Variables (colores y medidas) ====== */
+:root {
+  --header-top: #b1b0de;
+  --header-bottom: #000;
+  --panel: #282626;
+  --azul: #2d1bd8;
+  --borde-blanco: rgba(255, 255, 255, 0.83);
+  --amarillo: #e8bc42;
+  --sombra-escalonada: 1px 1px 0 #000, 3px 3px 0 #000, 5px 5px 0 #000, 7px 7px 0 #000, 9px 9px 0 #000;
+  --gutter: clamp(16px, 4vw, 40px);
+  --fuente-titulos: "Sixtyfour Convergence", "Press Start 2P", monospace;
+}
+
+/* ====== Base ====== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: "Press Start 2P", monospace;
+}
+
+img { max-width: 100%; }
+
+/* ====== Encabezado y menú ====== */
+.header {
+  background: linear-gradient(to top, var(--header-bottom), var(--header-top));
+  padding: 16px var(--gutter);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo img {
+  display: block;
+  width: clamp(150px, 18vw, 222px);
+  height: auto;
+  border: 3px solid #000;
+}
+
+.menu-toggle {
+  display: none;
+  font: inherit;
+  font-size: 12px;
+  background: #000;
+  color: #fff;
+  border: 3px double #fff;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.nav a {
+  display: block;
+  padding: 10px 14px;
+  font-size: 10px;
+  line-height: 1.4;
+  white-space: nowrap;
+  text-decoration: none;
+  background: #fff;
+  color: #000;
+  border: 3px double #000;
+}
+
+.nav a[aria-current="page"] {
+  background: #000;
+  color: #fff;
+  border-color: #fff;
+}
+
+.nav a:hover,
+.nav a:focus-visible {
+  background: var(--amarillo);
+  color: #000;
+}
+
+/* ====== Secciones ======
+   Cada sección lleva la clase "seccion" + una clase de fondo. */
+.seccion {
+  background-color: #1a1430;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  image-rendering: pixelated; /* los fondos pixelados se ven nítidos al agrandarse */
+  background-attachment: fixed;
+  padding: clamp(40px, 8vw, 110px) var(--gutter);
+}
+.seccion {
+  position: relative;
+  isolation: isolate;
+  clip-path: inset(0);
+  background-color: #1a1430;
+  padding: clamp(40px, 8vw, 110px) var(--gutter);
+}
+
+.seccion::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image: var(--fondo);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+}
+.seccion img { image-rendering: auto; }
+
+.seccion-inner {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(40px, 7vw, 90px);
+}
+
+/* ====== Fondos de cada sección ======
+   Las rutas son relativas a ESTE archivo (por eso empiezan con ../) */
+.fondo-inicio { background-image: url("../img/fondos/game-jam-2.gif"); }
+.fondo-oscuro { background-image: url("../img/fondos/oscuro.jpg"); background-color: #111; }
+.fondo-north  { background-image: url("../img/fondos/1456855014belton-5.webp"); }
+.fondo-west   { background-image: url("../img/fondos/fondo_west.gif"); }
+.fondo-east   { background-image: url("../img/fondos/fondo_east.gif"); }
+
+/* ====== Panel de título ====== */
+.panel {
+  background: var(--panel);
+  border-radius: clamp(16px, 3vw, 40px);
+  box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+  padding: clamp(20px, 4vw, 48px);
+}
+
+.panel h1 {
+  margin: 0;
+  font-family: var(--fuente-titulos);
+  font-weight: 400;
+  color: #000;
+  text-shadow: 3px 3px 0 #fff, 6px 6px 0 rgba(0, 0, 0, 0.2);
+  /* se achica con la pantalla para no cortar palabras */
+  font-size: clamp(1.1rem, calc((100vw - 6rem) / 12), 5.5rem);
+  line-height: 1.1;
+  overflow-wrap: normal;
+  word-break: keep-all;
+}
+
+/* ====== Banner de GIF / video ======
+   Ocupa todo el ancho de la pantalla. Cada GIF o video se muestra
+   entero en el centro y, detrás, una copia difuminada llena los costados. */
+.banner {
+  position: relative;
+  overflow: hidden;
+  /* márgenes negativos = se sale del padding de la sección, de borde a borde */
+  margin: clamp(40px, 7vw, 90px) calc(-1 * var(--gutter));
+  height: clamp(240px, 52vw, 78vh);
+  background: #000;
+  border-block: 10px solid var(--borde-blanco);
+}
+ 
+/* si el banner es lo último (o lo primero) de la sección, queda pegado al borde */
+.seccion > .banner:last-child  { margin-bottom: calc(-1 * var(--seccion-pad)); }
+.seccion > .banner:first-child { margin-top: calc(-1 * var(--seccion-pad)); }
+ 
+.banner-pista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  height: 100%;
+}
+ 
+.banner-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease, visibility 0.8s;
+}
+ 
+.banner-slide.activo {
+  opacity: 1;
+  visibility: visible;
+}
+ 
+.banner-slide img,
+.banner-slide video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+ 
+/* la imagen principal: entera y centrada */
+.banner-media { object-fit: contain; }
+ 
+/* la copia de atrás: llena todo, difuminada y oscurecida */
+.banner-fondo {
+  object-fit: cover;
+  filter: blur(20px) brightness(0.55) saturate(1.2);
+  transform: scale(1.15);
+}
+ 
+/* opción: llenar el banner recortando, sin copia difuminada */
+.banner.llenar .banner-media { object-fit: cover; }
+.banner.llenar .banner-fondo { display: none; }
+ 
+/* opción: píxeles nítidos (solo si el GIF no tiene dithering) */
+.banner.pixel .banner-media { image-rendering: pixelated; }
+ 
+.banner-btn {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  transform: translateY(-50%);
+  font: inherit;
+  font-size: clamp(12px, 2vw, 18px);
+  padding: 14px 16px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  border: 3px double #fff;
+  cursor: pointer;
+}
+ 
+.banner-btn:hover,
+.banner-btn:focus-visible {
+  background: var(--amarillo);
+  color: #000;
+}
+ 
+.banner-btn.anterior { left: var(--gutter); }
+.banner-btn.siguiente { right: var(--gutter); }
+ 
+.banner-puntos {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+ 
+.banner-puntos button {
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.5);
+  border: 2px solid #000;
+  cursor: pointer;
+}
+ 
+.banner-puntos button[aria-current="true"] { background: var(--amarillo); }
+ 
+/* barra que se llena mientras dura cada GIF o video */
+.banner-progreso {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 6px;
+  background: var(--amarillo);
+}
+/* ====== Proyectos (North, West, East) ====== */
+.proyecto {
+  width: 100%;
+  max-width: 980px;
+}
+
+/* en pantallas grandes se alternan a la izquierda y a la derecha */
+.proyecto:nth-of-type(odd)  { margin-right: auto; }
+.proyecto:nth-of-type(even) { margin-left: auto; }
+
+.proyecto-panel {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  gap: clamp(16px, 2.5vw, 28px);
+  padding: clamp(14px, 2.5vw, 24px);
+  background: var(--panel);
+  border-radius: 20px;
+}
+
+/* en los proyectos pares, la foto va a la derecha */
+.proyecto:nth-of-type(even) .proyecto-img { order: 2; }
+
+.proyecto-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.proyecto-equipo {
+  list-style: none;
+  margin: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(14px, 2.5vw, 28px);
+  background: var(--azul);
+  border: 15px solid var(--borde-blanco);
+  border-radius: 5px;
+  box-shadow: var(--sombra-escalonada);
+  font-size: clamp(0.75rem, 1.8vw, 1.6rem);
+  line-height: 1.4;
+  text-align: center;
+}
+
+.proyecto-titulo {
+  margin: 14px 0 0;
+  font-size: clamp(0.75rem, 2vw, 1.5rem);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.proyecto-titulo a {
+  display: block;
+  padding: 18px 20px;
+  background: var(--azul);
+  color: #fff;
+  border-radius: 20px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.proyecto-titulo a:hover,
+.proyecto-titulo a:focus-visible {
+  background: var(--amarillo);
+  color: #000;
+}
+
+/* ====== Tarjetas ====== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: clamp(24px, 4vw, 60px);
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  padding: 20px;
+  background: var(--azul);
+  border: 15px solid var(--borde-blanco);
+  border-radius: 5px;
+  box-shadow: var(--sombra-escalonada);
+  color: var(--amarillo);
+  font-family: var(--fuente-titulos);
+  font-size: clamp(1.3rem, 2.4vw, 2.2rem);
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover,
+.card:focus-visible {
+  transform: translate(-3px, -3px);
+  box-shadow: var(--sombra-escalonada), 12px 12px 0 #000;
+}
+
+/* ====== Celular ====== */
+@media (max-width: 760px) {
+  .menu-toggle { display: block; }
+  .nav { flex-basis: 100%; display: none; }
+  .nav.open { display: block; }
+  .nav ul { flex-direction: column; }
+  .nav a { white-space: normal; text-align: center; }
+
+  .carrusel { border-width: 8px; }
+  .carrusel-btn { padding: 8px 10px; }
+
+  .proyecto-panel { grid-template-columns: 1fr; }
+  .proyecto:nth-of-type(even) .proyecto-img { order: 0; }
+  .proyecto-equipo {
+    border-width: 8px;
+    font-size: clamp(0.9rem, 4.5vw, 1.3rem);
+  }
+}
+
+/* ====== Menos movimiento si el usuario lo pide ====== */
+@media (prefers-reduced-motion: reduce) {
+  .carrusel-pista,
+  .card { transition: none; }
+}
